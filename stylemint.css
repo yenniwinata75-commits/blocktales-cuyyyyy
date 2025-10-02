@@ -1,0 +1,24 @@
+h1{
+	font-famili:;
+	font-size:50px;
+	color:black;
+}
+h3{
+	font-famili: sans-serif;
+	font-size:20px;
+	color: black;
+}
+ul{
+	display:inline-flex;
+	column-gap: 170px;
+	list-style: none;
+	font-size: 20px;
+	color:black;
+}
+P{
+	font-size: 30px;
+	color:black;
+}
+body{
+	background-color: darkgray;
+}
